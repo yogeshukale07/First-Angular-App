@@ -1,0 +1,21 @@
+<p>switch-demo works!</p>
+
+<button (click)="callRed()">Red</button>
+<button (click)="callBlue()">Blue</button>
+<button (click)="callYellow()">Yellow</button>
+<input type="text" placeholder="Enter Color" (input)="changeColor($event)">
+
+@switch (mySignal()) {
+@case ('Red') {
+<h1 style="background-color: red;">This is {{mySignal()}} 123 </h1>
+}
+@case ('Blue') {
+<h1 style="background-color: blue;">This is {{mySignal()}}</h1>
+}
+@case ('Yellow') {
+<h1 style="background-color: yellow;">This is {{mySignal()}}</h1>
+}
+@default {
+<h1>Default Case</h1>
+}
+}

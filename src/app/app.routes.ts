@@ -1,18 +1,24 @@
 import { Routes } from '@angular/router';
 
 export const routes: Routes = [
-{
-    path:'',
-    pathMatch: 'full',
-    loadComponent: () => {
-        return import('./home/home').then((m) => m.Home);
+    {
+        path: '',
+        pathMatch: 'full',
+        loadComponent: () => {
+            return import('./home/home').then((m) => m.Home);
+        }
+    },
+    {
+        path: 'todos',
+        loadComponent: () => {
+            return import('./todos/todos').then((m) => m.TodoComponent);
+        }
+    },
+    {
+        path: 'switch',
+        loadComponent: () => {
+            return import('./components/switch-demo/switch-demo').then((m) => m.SwitchDemo)
+        }
     }
-},
-{
-    path:'todos',
-    loadComponent: () => {
-        return import('./todos/todos').then((m)=> m.TodoComponent);
-    }
-}
 
 ];
