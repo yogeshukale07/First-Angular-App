@@ -19,6 +19,12 @@ export const routes: Routes = [
         loadComponent: () => {
             return import('./components/switch-demo/switch-demo').then((m) => m.SwitchDemo)
         }
+    },
+    {
+        path: 'forloop',
+        loadComponent: () => {
+            return import('./components/forloop/forloop').then((m) => m.Forloop)
+        }
     }
 
 ];

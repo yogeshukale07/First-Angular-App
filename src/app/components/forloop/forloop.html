@@ -1,0 +1,14 @@
+<p>forloop works!</p>
+@for (item of arr; track item) {
+<h1> {{item}}</h1>
+}
+
+@for (emp of emps; track $index; let i = $index) {
+<h1>
+    <span>Index : {{i}} ABC</span>
+    <span>{{emp.empId}}</span>
+    <span>{{emp.name}}</span>
+    <span>{{emp.salary}}</span>
+    <button (click)="getName(emp.name)">GetName</button>
+</h1>
+}
