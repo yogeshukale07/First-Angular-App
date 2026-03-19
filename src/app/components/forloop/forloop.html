@@ -12,8 +12,7 @@
 }
 
 @for (emp of emps; track emp; let i = $index) {
-<h1>
-
+<h1 [style.backgroundColor]="$even? 'Yellow':'red'" [style.fontSize.pt]="55">
     <span>{{$first}} </span>
     <span>{{$last}} </span>
     <span>Index : {{i}} ABC</span>
