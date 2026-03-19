@@ -37,6 +37,12 @@ export const routes: Routes = [
         loadComponent: () => {
             return import('./components/computed-signal/computed-signal').then((m) => m.ComputedSignal);
         }
+    },
+    {
+        path: 'todo',
+        loadComponent: () => {
+            return import('./components/todo-list/todo-list').then((m) => m.TodoList);
+        }
     }
 
 ];

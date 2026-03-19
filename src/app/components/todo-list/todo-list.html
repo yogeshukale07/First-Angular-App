@@ -1,0 +1,12 @@
+<p>todo-list works! </p>
+<input type="text" placeholder="Enter Task.." [(ngModel)]="task">
+<button (click)="addTask()">Add Task</button>
+<hr>
+@for (item of taskList; track $index) {
+
+<ul class="task-list">
+    <li>{{$index+1}} </li>
+    <li>{{item.task}}</li>
+    <li><button (click)="deleteTask(item.id)">Delete</button></li>
+</ul>
+}
