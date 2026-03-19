@@ -1,12 +1,22 @@
 <p>forloop works!</p>
 @for (item of arr; track item) {
-<h1> {{item}}</h1>
+@if ($even) {
+<h1 style="background-color: aqua;"> {{item}}</h1>
+}
+@if($odd) {
+<h1 style="background-color: blue;"> {{item}}</h1>
+}
+<h1>{{$count}}</h1>
+<h1>{{$index}}</h1>
+
 }
 
-@for (emp of emps; track $index; let i = $index) {
+@for (emp of emps; track emp; let i = $index) {
 <h1>
+    <span>{{$first}} </span>
+    <span>{{$last}} </span>
     <span>Index : {{i}} ABC</span>
-    <span>{{emp.empId}}</span>
+    <!-- <span>{{emp.empId}}</span> -->
     <span>{{emp.name}}</span>
     <span>{{emp.salary}}</span>
     <button (click)="getName(emp.name)">GetName</button>
