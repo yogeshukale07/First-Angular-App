@@ -25,6 +25,12 @@ export const routes: Routes = [
         loadComponent: () => {
             return import('./components/forloop/forloop').then((m) => m.Forloop)
         }
+    },
+    {
+        path: 'signaleffect',
+        loadComponent: () => {
+            return import('./components/signaleffect/signaleffect').then((m) => m.Signaleffect)
+        }
     }
 
 ];
