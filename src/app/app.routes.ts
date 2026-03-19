@@ -31,6 +31,12 @@ export const routes: Routes = [
         loadComponent: () => {
             return import('./components/signaleffect/signaleffect').then((m) => m.Signaleffect)
         }
+    },
+    {
+        path: 'computedsignal',
+        loadComponent: () => {
+            return import('./components/computed-signal/computed-signal').then((m) => m.ComputedSignal);
+        }
     }
 
 ];
